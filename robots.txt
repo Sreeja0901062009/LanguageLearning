@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://fffstanza.github.io/seo-assessment-websites/28-language-learning-platform/sitemap.xml
